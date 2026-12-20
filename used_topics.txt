@@ -767,3 +767,4 @@ Karibu dzieli się górę
 2026-12-19: Praca z triggerami i reakcjami obronnymi
 2026-12-20: Zrozumienie mechanizmów obronnych
 2026-12-20: Odbudowa zaufania do siebie
+2026-12-20: Jak przestać obwiniać się za wszystko
